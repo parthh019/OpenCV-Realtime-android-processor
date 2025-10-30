@@ -1,0 +1,11 @@
+{
+  "name": "web-viewer",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "npx serve"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

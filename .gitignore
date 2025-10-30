@@ -1,0 +1,10 @@
+.gradle
+/local.properties
+/.idea
+/build
+/.gradle
+/.externalNativeBuild
+app/.cxx
+OpenCV-android-sdk/build
+node_modules
+/web/dist
